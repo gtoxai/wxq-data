@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T03:00:33.953Z",
-  "latest": "2026-12-07",
+  "generatedAt": "2026-12-08T07:25:57.796Z",
+  "latest": "2026-12-08",
   "days": [
     {
       "date": "2026-11-10",
@@ -622,6 +622,29 @@
       "details": 145,
       "file": "snapshots/2026-12-07.json",
       "detailsFile": "snapshots/2026-12-07.details.json"
+    },
+    {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T07:25:57.796Z",
+      "sources": [
+        "wxq666"
+      ],
+      "windows": [
+        1,
+        3,
+        7
+      ],
+      "segments": [
+        "king-1000",
+        "king-5000"
+      ],
+      "snapshots": 6,
+      "rows": 280,
+      "lineups": 219,
+      "lordLineups": 374,
+      "details": 139,
+      "file": "snapshots/2026-12-08.json",
+      "detailsFile": "snapshots/2026-12-08.details.json"
     }
   ]
 }
